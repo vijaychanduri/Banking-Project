@@ -1,6 +1,15 @@
 const express = require("express");
 const cookieParser = require("cookie-parser");
 
+const cors = require("cors");
+
+app.use(
+  cors({
+    origin: "https://banking-web-applicat-yi0y.bolt.host",
+    credentials: true,
+  }),
+);
+
 const app = express();
 app.use(cookieParser());
 
