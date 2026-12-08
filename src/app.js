@@ -5,7 +5,10 @@ const cors = require("cors");
 
 app.use(
   cors({
-    origin: "https://banking-web-applicat-yi0y.bolt.host",
+    origin: [
+      "http://localhost:5173",
+      "https://banking-web-applicat-yi0y.bolt.host",
+    ],
     credentials: true,
   }),
 );
