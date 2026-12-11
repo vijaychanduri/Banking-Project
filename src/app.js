@@ -9,6 +9,7 @@ app.use(
     origin: [
       "http://localhost:5173",
       "https://banking-web-applicat-yi0y.bolt.host",
+      "https://bankingprojectfrontend.vercel.app",
     ],
     credentials: true,
   }),
